@@ -1,0 +1,730 @@
+{
+  "weapons": [
+    {
+      "idx": 0,
+      "id": "무쇠 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 3,
+      "criPro": 3,
+      "criDamage": 3,
+      "bossAtk": 3
+    },
+    {
+      "idx": 1,
+      "id": "강철 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 6,
+      "criPro": 6,
+      "criDamage": 6,
+      "bossAtk": 6
+    },
+    {
+      "idx": 2,
+      "id": "은빛 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 9,
+      "criPro": 9,
+      "criDamage": 9,
+      "bossAtk": 9
+    },
+    {
+      "idx": 3,
+      "id": "화려한 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 12,
+      "criPro": 12,
+      "criDamage": 12,
+      "bossAtk": 12
+    },
+    {
+      "idx": 4,
+      "id": "은밀한 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 15,
+      "criPro": 15,
+      "criDamage": 15,
+      "bossAtk": 15
+    },
+    {
+      "idx": 5,
+      "id": "출혈 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 18,
+      "criPro": 18,
+      "criDamage": 18,
+      "bossAtk": 18
+    },
+    {
+      "idx": 6,
+      "id": "뾰족 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 21,
+      "criPro": 21,
+      "criDamage": 21,
+      "bossAtk": 21
+    },
+    {
+      "idx": 7,
+      "id": "스산한 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 24,
+      "criPro": 24,
+      "criDamage": 24,
+      "bossAtk": 24
+    },
+    {
+      "idx": 8,
+      "id": "사막 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 27,
+      "criPro": 27,
+      "criDamage": 27,
+      "bossAtk": 27
+    },
+    {
+      "idx": 9,
+      "id": "독 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 30,
+      "criPro": 30,
+      "criDamage": 30,
+      "bossAtk": 30
+    },
+    {
+      "idx": 10,
+      "id": "벚꽃 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 33,
+      "criPro": 33,
+      "criDamage": 33,
+      "bossAtk": 33
+    },
+    {
+      "idx": 11,
+      "id": "톱 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 36,
+      "criPro": 36,
+      "criDamage": 36,
+      "bossAtk": 36
+    },
+    {
+      "idx": 12,
+      "id": "신성 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 39,
+      "criPro": 39,
+      "criDamage": 39,
+      "bossAtk": 39
+    },
+    {
+      "idx": 13,
+      "id": "피의 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 42,
+      "criPro": 42,
+      "criDamage": 42,
+      "bossAtk": 42
+    },
+    {
+      "idx": 14,
+      "id": "기괴한 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 45,
+      "criPro": 45,
+      "criDamage": 45,
+      "bossAtk": 45
+    },
+    {
+      "idx": 15,
+      "id": "냉기 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 48,
+      "criPro": 48,
+      "criDamage": 48,
+      "bossAtk": 48
+    },
+    {
+      "idx": 16,
+      "id": "묵직 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 51,
+      "criPro": 51,
+      "criDamage": 51,
+      "bossAtk": 51
+    },
+    {
+      "idx": 17,
+      "id": "축복 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 54,
+      "criPro": 54,
+      "criDamage": 54,
+      "bossAtk": 54
+    },
+    {
+      "idx": 18,
+      "id": "저주받은 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 57,
+      "criPro": 57,
+      "criDamage": 57,
+      "bossAtk": 57
+    },
+    {
+      "idx": 19,
+      "id": "불꽃 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 60,
+      "criPro": 60,
+      "criDamage": 60,
+      "bossAtk": 60
+    },
+    {
+      "idx": 20,
+      "id": "대지의 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 63,
+      "criPro": 63,
+      "criDamage": 63,
+      "bossAtk": 63
+    },
+    {
+      "idx": 21,
+      "id": "지옥 검",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 66,
+      "criPro": 66,
+      "criDamage": 66,
+      "bossAtk": 66
+    },
+    {
+      "idx": 22,
+      "id": "구리 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 3,
+      "criPro": 3,
+      "criDamage": 3,
+      "bossAtk": 3
+    },
+    {
+      "idx": 23,
+      "id": "무쇠 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 6,
+      "criPro": 6,
+      "criDamage": 6,
+      "bossAtk": 6
+    },
+    {
+      "idx": 24,
+      "id": "녹슨 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 9,
+      "criPro": 9,
+      "criDamage": 9,
+      "bossAtk": 9
+    },
+    {
+      "idx": 25,
+      "id": "철 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 12,
+      "criPro": 12,
+      "criDamage": 12,
+      "bossAtk": 12
+    },
+    {
+      "idx": 26,
+      "id": "암살 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 15,
+      "criPro": 15,
+      "criDamage": 15,
+      "bossAtk": 15
+    },
+    {
+      "idx": 27,
+      "id": "새하얀 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 18,
+      "criPro": 18,
+      "criDamage": 18,
+      "bossAtk": 18
+    },
+    {
+      "idx": 28,
+      "id": "강철 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 21,
+      "criPro": 21,
+      "criDamage": 21,
+      "bossAtk": 21
+    },
+    {
+      "idx": 29,
+      "id": "황금 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 24,
+      "criPro": 24,
+      "criDamage": 24,
+      "bossAtk": 24
+    },
+    {
+      "idx": 30,
+      "id": "고대 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 27,
+      "criPro": 27,
+      "criDamage": 27,
+      "bossAtk": 27
+    },
+    {
+      "idx": 31,
+      "id": "독 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 30,
+      "criPro": 30,
+      "criDamage": 30,
+      "bossAtk": 30
+    },
+    {
+      "idx": 32,
+      "id": "벚꽃 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 33,
+      "criPro": 33,
+      "criDamage": 33,
+      "bossAtk": 33
+    },
+    {
+      "idx": 33,
+      "id": "미래 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 36,
+      "criPro": 36,
+      "criDamage": 36,
+      "bossAtk": 36
+    },
+    {
+      "idx": 34,
+      "id": "불길한 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 39,
+      "criPro": 39,
+      "criDamage": 39,
+      "bossAtk": 39
+    },
+    {
+      "idx": 35,
+      "id": "용암 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 42,
+      "criPro": 42,
+      "criDamage": 42,
+      "bossAtk": 42
+    },
+    {
+      "idx": 36,
+      "id": "날렵한 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 45,
+      "criPro": 45,
+      "criDamage": 45,
+      "bossAtk": 45
+    },
+    {
+      "idx": 37,
+      "id": "냉기 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 48,
+      "criPro": 48,
+      "criDamage": 48,
+      "bossAtk": 48
+    },
+    {
+      "idx": 38,
+      "id": "처형 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 51,
+      "criPro": 51,
+      "criDamage": 51,
+      "bossAtk": 51
+    },
+    {
+      "idx": 39,
+      "id": "신성 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 54,
+      "criPro": 54,
+      "criDamage": 54,
+      "bossAtk": 54
+    },
+    {
+      "idx": 40,
+      "id": "저주받은 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 57,
+      "criPro": 57,
+      "criDamage": 57,
+      "bossAtk": 57
+    },
+    {
+      "idx": 41,
+      "id": "승리의 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 60,
+      "criPro": 60,
+      "criDamage": 60,
+      "bossAtk": 60
+    },
+    {
+      "idx": 42,
+      "id": "태양 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 63,
+      "criPro": 63,
+      "criDamage": 63,
+      "bossAtk": 63
+    },
+    {
+      "idx": 43,
+      "id": "지옥 도끼",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 66,
+      "criPro": 66,
+      "criDamage": 66,
+      "bossAtk": 66
+    },
+    {
+      "idx": 44,
+      "id": "돌 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 3,
+      "criPro": 3,
+      "criDamage": 3,
+      "bossAtk": 3
+    },
+    {
+      "idx": 45,
+      "id": "철 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 6,
+      "criPro": 6,
+      "criDamage": 6,
+      "bossAtk": 6
+    },
+    {
+      "idx": 46,
+      "id": "묵직한 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 9,
+      "criPro": 9,
+      "criDamage": 9,
+      "bossAtk": 9
+    },
+    {
+      "idx": 47,
+      "id": "해골 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 12,
+      "criPro": 12,
+      "criDamage": 12,
+      "bossAtk": 12
+    },
+    {
+      "idx": 48,
+      "id": "은 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 15,
+      "criPro": 15,
+      "criDamage": 15,
+      "bossAtk": 15
+    },
+    {
+      "idx": 49,
+      "id": "바이킹 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 18,
+      "criPro": 18,
+      "criDamage": 18,
+      "bossAtk": 18
+    },
+    {
+      "idx": 50,
+      "id": "벚꽃 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 21,
+      "criPro": 21,
+      "criDamage": 21,
+      "bossAtk": 21
+    },
+    {
+      "idx": 51,
+      "id": "황금 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 24,
+      "criPro": 24,
+      "criDamage": 24,
+      "bossAtk": 24
+    },
+    {
+      "idx": 52,
+      "id": "냉기 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 27,
+      "criPro": 27,
+      "criDamage": 27,
+      "bossAtk": 27
+    },
+    {
+      "idx": 53,
+      "id": "독 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 30,
+      "criPro": 30,
+      "criDamage": 30,
+      "bossAtk": 30
+    },
+    {
+      "idx": 54,
+      "id": "분홍 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 33,
+      "criPro": 33,
+      "criDamage": 33,
+      "bossAtk": 33
+    },
+    {
+      "idx": 55,
+      "id": "미스릴 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 36,
+      "criPro": 36,
+      "criDamage": 36,
+      "bossAtk": 36
+    },
+    {
+      "idx": 56,
+      "id": "아다만티움 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 39,
+      "criPro": 39,
+      "criDamage": 39,
+      "bossAtk": 39
+    },
+    {
+      "idx": 57,
+      "id": "불꽃 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 42,
+      "criPro": 42,
+      "criDamage": 42,
+      "bossAtk": 42
+    },
+    {
+      "idx": 58,
+      "id": "묠니르 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 45,
+      "criPro": 45,
+      "criDamage": 45,
+      "bossAtk": 45
+    },
+    {
+      "idx": 59,
+      "id": "고대 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 48,
+      "criPro": 48,
+      "criDamage": 48,
+      "bossAtk": 48
+    },
+    {
+      "idx": 60,
+      "id": "처형 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 51,
+      "criPro": 51,
+      "criDamage": 51,
+      "bossAtk": 51
+    },
+    {
+      "idx": 61,
+      "id": "승리의 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 54,
+      "criPro": 54,
+      "criDamage": 54,
+      "bossAtk": 54
+    },
+    {
+      "idx": 62,
+      "id": "저주받은 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 57,
+      "criPro": 57,
+      "criDamage": 57,
+      "bossAtk": 57
+    },
+    {
+      "idx": 63,
+      "id": "태양 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 60,
+      "criPro": 60,
+      "criDamage": 60,
+      "bossAtk": 60
+    },
+    {
+      "idx": 64,
+      "id": "폭발 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 63,
+      "criPro": 63,
+      "criDamage": 63,
+      "bossAtk": 63
+    },
+    {
+      "idx": 65,
+      "id": "지옥 해머",
+      "upgrade": 0,
+      "isOwned": false,
+
+      "atkDamage": 66,
+      "criPro": 66,
+      "criDamage": 66,
+      "bossAtk": 66
+    }
+  ]
+}

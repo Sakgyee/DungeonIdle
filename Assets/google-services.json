@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "616597180295",
+    "project_id": "dungeonidlegame",
+    "storage_bucket": "dungeonidlegame.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616597180295:android:d07ee3bcbf8fc5438acd22",
+        "android_client_info": {
+          "package_name": "com.SGame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "616597180295-mb8t4kki6m9eqobco163k3tm0dt4n291.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8DNfm63LyJR9xhyvlPUXwvwVG1ahxdts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "616597180295-mb8t4kki6m9eqobco163k3tm0dt4n291.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

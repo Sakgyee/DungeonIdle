@@ -1,0 +1,10 @@
+모든 파일과 폴더를 일단 무시
+/*
+
+우리가 올릴 3대장 폴더와 그 안의 내용물은 제외 (추적함)
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+.gitignore 파일 자체도 깃허브에 올라가야 하므로 제외
+!.gitignore

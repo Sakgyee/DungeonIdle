@@ -1,0 +1,831 @@
+{
+  "equipMent": [
+    {
+      "idx": 0,
+      "id": "나무 목걸이",
+      "rarity": 0,
+      "setID": 0,
+      "isOwned": false,
+
+      "avoidanceRate": 1,
+      "upgradePro": 1,
+      "upgradeDis": 1
+    },
+    {
+      "idx": 1,
+      "id": "돌 목걸이",
+      "rarity": 0,
+      "setID": 1,
+      "isOwned": false,
+
+      "avoidanceRate": 2,
+      "upgradePro": 2,
+      "upgradeDis": 2
+    },
+    {
+      "idx": 2,
+      "id": "구리 목걸이",
+      "rarity": 0,
+      "setID": 2,
+      "isOwned": false,
+
+      "avoidanceRate": 3,
+      "upgradePro": 3,
+      "upgradeDis": 3
+    },
+    {
+      "idx": 3,
+      "id": "철 목걸이",
+      "rarity": 0,
+      "setID": 3,
+      "isOwned": false,
+
+      "avoidanceRate": 4,
+      "upgradePro": 4,
+      "upgradeDis": 4
+    },
+    {
+      "idx": 4,
+      "id": "은 목걸이",
+      "rarity": 0,
+      "setID": 4,
+      "isOwned": false,
+
+      "avoidanceRate": 5,
+      "upgradePro": 5,
+      "upgradeDis": 5
+    },
+    {
+      "id": "금 목걸이",
+      "rarity": 0,
+      "idx": 5,
+      "setID": 5,
+      "isOwned": false,
+
+      "avoidanceRate": 6,
+      "upgradePro": 6,
+      "upgradeDis": 6
+    },
+    {
+      "id": "불타는 목걸이",
+      "rarity": 0,
+      "idx": 6,
+      "setID": 6,
+      "isOwned": false,
+
+      "avoidanceRate": 7,
+      "upgradePro": 7,
+      "upgradeDis": 7
+    },
+    {
+      "id": "재빠른 목걸이",
+      "rarity": 0,
+      "idx": 7,
+      "setID": 7,
+      "isOwned": false,
+
+      "avoidanceRate": 8,
+      "upgradePro": 8,
+      "upgradeDis": 8
+    },
+    {
+      "id": "용암 목걸이",
+      "rarity": 0,
+      "idx": 8,
+      "setID": 8,
+      "isOwned": false,
+
+      "avoidanceRate": 9,
+      "upgradePro": 9,
+      "upgradeDis": 9
+    },
+    {
+      "id": "루비 목걸이",
+      "rarity": 0,
+      "idx": 9,
+      "setID": 9,
+      "isOwned": false,
+
+      "avoidanceRate": 10,
+      "upgradePro": 10,
+      "upgradeDis": 10
+    },
+    {
+      "id": "얼음 목걸이",
+      "rarity": 0,
+      "idx": 10,
+      "setID": 10,
+      "isOwned": false,
+
+      "avoidanceRate": 11,
+      "upgradePro": 11,
+      "upgradeDis": 11
+    },
+    {
+      "id": "지옥의 목걸이",
+      "rarity": 0,
+      "idx": 11,
+      "setID": 11,
+      "isOwned": false,
+
+      "avoidanceRate": 12,
+      "upgradePro": 12,
+      "upgradeDis": 12
+    },
+    {
+      "id": "피의 목걸이",
+      "rarity": 0,
+      "idx": 12,
+      "setID": 12,
+      "isOwned": false,
+
+      "avoidanceRate": 13,
+      "upgradePro": 13,
+      "upgradeDis": 13
+    },
+    {
+      "id": "서늘한 목걸이",
+      "rarity": 0,
+      "idx": 13,
+      "setID": 13,
+      "isOwned": false,
+
+      "avoidanceRate": 14,
+      "upgradePro": 14,
+      "upgradeDis": 14
+    },
+    {
+      "id": "옭아매는 목걸이",
+      "rarity": 0,
+      "idx": 14,
+      "setID": 14,
+      "isOwned": false,
+
+      "avoidanceRate": 15,
+      "upgradePro": 15,
+      "upgradeDis": 15
+    },
+    {
+      "id": "저주받은 목걸이",
+      "rarity": 0,
+      "idx": 15,
+      "setID": 15,
+      "isOwned": false,
+
+      "avoidanceRate": 16,
+      "upgradePro": 16,
+      "upgradeDis": 16
+    },
+    {
+      "id": "부조화의 목걸이",
+      "rarity": 0,
+      "idx": 16,
+      "setID": 16,
+      "isOwned": false,
+
+      "avoidanceRate": 17,
+      "upgradePro": 17,
+      "upgradeDis": 17
+    },
+    {
+      "id": "신비한 목걸이",
+      "rarity": 0,
+      "idx": 17,
+      "setID": 17,
+      "isOwned": false,
+
+      "avoidanceRate": 18,
+      "upgradePro": 18,
+      "upgradeDis": 18
+    },
+    {
+      "id": "신념의 목걸이",
+      "rarity": 0,
+      "idx": 18,
+      "setID": 18,
+      "isOwned": false,
+
+      "avoidanceRate": 19,
+      "upgradePro": 19,
+      "upgradeDis": 19
+    },
+    {
+      "id": "흉측한 목걸이",
+      "rarity": 0,
+      "idx": 19,
+      "setID": 19,
+      "isOwned": false,
+
+      "avoidanceRate": 20,
+      "upgradePro": 20,
+      "upgradeDis": 20
+    },
+    {
+      "id": "마법공학 목걸이",
+      "rarity": 0,
+      "idx": 20,
+      "setID": 20,
+      "isOwned": false,
+
+      "avoidanceRate": 21,
+      "upgradePro": 21,
+      "upgradeDis": 21
+    },
+    {
+      "id": "찬란한 목걸이",
+      "rarity": 0,
+      "idx": 21,
+      "setID": 21,
+      "isOwned": false,
+
+      "avoidanceRate": 22,
+      "upgradePro": 22,
+      "upgradeDis": 22
+    },
+    {
+      "id": "진실의 목걸이",
+      "rarity": 0,
+      "idx": 22,
+      "setID": 22,
+      "isOwned": false,
+
+      "avoidanceRate": 23,
+      "upgradePro": 23,
+      "upgradeDis": 23
+    },
+    {
+      "id": "으스스한 목걸이",
+      "rarity": 0,
+      "idx": 23,
+      "setID": 23,
+      "isOwned": false,
+
+      "avoidanceRate": 24,
+      "upgradePro": 24,
+      "upgradeDis": 24
+    },
+    {
+      "id": "불변의 목걸이",
+      "rarity": 0,
+      "idx": 24,
+      "setID": 24,
+      "isOwned": false,
+
+      "avoidanceRate": 25,
+      "upgradePro": 25,
+      "upgradeDis": 25
+    },
+
+    {
+      "id": "나무 반지",
+      "rarity": 0,
+      "idx": 25,
+      "setID": 0,
+      "isOwned": false,
+
+      "goldUp": 1,
+      "expUp": 1,
+      "materialUp": 1
+    },
+    {
+      "id": "돌 반지",
+      "rarity": 0,
+      "idx": 26,
+      "setID": 1,
+      "isOwned": false,
+
+      "goldUp": 2,
+      "expUp": 2,
+      "materialUp": 2
+    },
+    {
+      "id": "구리 반지",
+      "rarity": 0,
+      "idx": 27,
+      "setID": 2,
+      "isOwned": false,
+
+      "goldUp": 3,
+      "expUp": 3,
+      "materialUp": 3
+    },
+    {
+      "id": "철 반지",
+      "rarity": 0,
+      "idx": 28,
+      "setID": 3,
+      "isOwned": false,
+
+      "goldUp": 4,
+      "expUp": 4,
+      "materialUp": 4
+    },
+    {
+      "id": "은 반지",
+      "rarity": 0,
+      "idx": 29,
+      "setID": 4,
+      "isOwned": false,
+
+      "goldUp": 5,
+      "expUp": 5,
+      "materialUp": 5
+    },
+    {
+      "id": "금 반지",
+      "rarity": 0,
+      "idx": 30,
+      "setID": 5,
+      "isOwned": false,
+
+      "goldUp": 6,
+      "expUp": 6,
+      "materialUp": 6
+    },
+    {
+      "id": "불타는 반지",
+      "rarity": 0,
+      "idx": 31,
+      "setID": 6,
+      "isOwned": false,
+
+      "goldUp": 7,
+      "expUp": 7,
+      "materialUp": 7
+    },
+    {
+      "id": "재빠른 반지",
+      "rarity": 0,
+      "idx": 32,
+      "setID": 7,
+      "isOwned": false,
+
+      "goldUp": 8,
+      "expUp": 8,
+      "materialUp": 8
+    },
+    {
+      "id": "용암 반지",
+      "rarity": 0,
+      "idx": 33,
+      "setID": 8,
+      "isOwned": false,
+
+      "goldUp": 9,
+      "expUp": 9,
+      "materialUp": 9
+    },
+    {
+      "id": "루비 반지",
+      "rarity": 0,
+      "idx": 34,
+      "setID": 9,
+      "isOwned": false,
+
+      "goldUp": 10,
+      "expUp": 10,
+      "materialUp": 10
+    },
+    {
+      "id": "얼음 반지",
+      "rarity": 0,
+      "idx": 35,
+      "setID": 10,
+      "isOwned": false,
+
+      "goldUp": 11,
+      "expUp": 11,
+      "materialUp": 11
+    },
+    {
+      "id": "지옥 반지",
+      "rarity": 0,
+      "idx": 36,
+      "setID": 11,
+      "isOwned": false,
+
+      "goldUp": 12,
+      "expUp": 12,
+      "materialUp": 12
+    },
+    {
+      "id": "피의 반지",
+      "rarity": 0,
+      "idx": 37,
+      "setID": 12,
+      "isOwned": false,
+
+      "goldUp": 13,
+      "expUp": 13,
+      "materialUp": 13
+    },
+    {
+      "id": "서늘한 반지",
+      "rarity": 0,
+      "idx": 38,
+      "setID": 13,
+      "isOwned": false,
+
+      "goldUp": 14,
+      "expUp": 14,
+      "materialUp": 14
+    },
+    {
+      "id": "옭아매는 반지",
+      "rarity": 0,
+      "idx": 39,
+      "setID": 14,
+      "isOwned": false,
+
+      "goldUp": 15,
+      "expUp": 15,
+      "materialUp": 15
+    },
+    {
+      "id": "저주받은 반지",
+      "rarity": 0,
+      "idx": 40,
+      "setID": 15,
+      "isOwned": false,
+
+      "goldUp": 16,
+      "expUp": 16,
+      "materialUp": 16
+    },
+    {
+      "id": "부조화의 반지",
+      "rarity": 0,
+      "idx": 41,
+      "setID": 16,
+      "isOwned": false,
+
+      "goldUp": 17,
+      "expUp": 17,
+      "materialUp": 17
+    },
+    {
+      "id": "신비한 반지",
+      "rarity": 0,
+      "idx": 42,
+      "setID": 17,
+      "isOwned": false,
+
+      "goldUp": 18,
+      "expUp": 18,
+      "materialUp": 18
+    },
+    {
+      "id": "신념의 반지",
+      "rarity": 0,
+      "idx": 43,
+      "setID": 18,
+      "isOwned": false,
+
+      "goldUp": 19,
+      "expUp": 19,
+      "materialUp": 19
+    },
+    {
+      "id": "흉측한 반지",
+      "rarity": 0,
+      "idx": 44,
+      "setID": 19,
+      "isOwned": false,
+
+      "goldUp": 20,
+      "expUp": 20,
+      "materialUp": 20
+    },
+    {
+      "id": "마법공학 반지",
+      "rarity": 0,
+      "idx": 45,
+      "setID": 20,
+      "isOwned": false,
+
+      "goldUp": 21,
+      "expUp": 21,
+      "materialUp": 21
+    },
+    {
+      "id": "찬란한 반지",
+      "rarity": 0,
+      "idx": 46,
+      "setID": 21,
+      "isOwned": false,
+
+      "goldUp": 22,
+      "expUp": 22,
+      "materialUp": 22
+    },
+    {
+      "id": "진실의 반지",
+      "rarity": 0,
+      "idx": 47,
+      "setID": 22,
+      "isOwned": false,
+
+      "goldUp": 23,
+      "expUp": 23,
+      "materialUp": 23
+    },
+    {
+      "id": "으스스한 반지",
+      "rarity": 0,
+      "idx": 48,
+      "setID": 23,
+      "isOwned": false,
+
+      "goldUp": 24,
+      "expUp": 24,
+      "materialUp": 24
+    },
+    {
+      "id": "불변의 반지",
+      "rarity": 0,
+      "idx": 49,
+      "setID": 24,
+      "isOwned": false,
+
+      "goldUp": 25,
+      "expUp": 25,
+      "materialUp": 25
+    },
+
+    {
+      "id": "나무 방패",
+      "rarity": 0,
+      "idx": 50,
+      "setID": 0,
+      "isOwned": false,
+
+      "hp": 10,
+      "def": 1,
+      "recovery": 1
+    },
+    {
+      "id": "돌 방패",
+      "rarity": 0,
+      "idx": 51,
+      "setID": 1,
+      "isOwned": false,
+
+      "hp": 20,
+      "def": 2,
+      "recovery": 2
+    },
+    {
+      "id": "구리 방패",
+      "rarity": 0,
+      "idx": 52,
+      "setID": 2,
+      "isOwned": false,
+
+      "hp": 30,
+      "def": 3,
+      "recovery": 3
+    },
+    {
+      "id": "철 방패",
+      "rarity": 0,
+      "idx": 53,
+      "setID": 3,
+      "isOwned": false,
+
+      "hp": 40,
+      "def": 4,
+      "recovery": 4
+    },
+    {
+      "id": "은 방패",
+      "rarity": 0,
+      "idx": 54,
+      "setID": 4,
+      "isOwned": false,
+
+      "hp": 50,
+      "def": 5,
+      "recovery": 5
+    },
+    {
+      "id": "금 방패",
+      "rarity": 0,
+      "idx": 55,
+      "setID": 5,
+      "isOwned": false,
+
+      "hp": 60,
+      "def": 6,
+      "recovery": 6
+    },
+    {
+      "id": "불타는 방패",
+      "rarity": 0,
+      "idx": 56,
+      "setID": 6,
+      "isOwned": false,
+
+      "hp": 70,
+      "def": 7,
+      "recovery": 7
+    },
+    {
+      "id": "재빠른 방패",
+      "rarity": 0,
+      "idx": 57,
+      "setID": 7,
+      "isOwned": false,
+
+      "hp": 80,
+      "def": 8,
+      "recovery": 8
+    },
+    {
+      "id": "용암 방패",
+      "rarity": 0,
+      "idx": 58,
+      "setID": 8,
+      "isOwned": false,
+
+      "hp": 90,
+      "def": 9,
+      "recovery": 9
+    },
+    {
+      "id": "루비 방패",
+      "rarity": 0,
+      "idx": 59,
+      "setID": 9,
+      "isOwned": false,
+
+      "hp": 100,
+      "def": 10,
+      "recovery": 10
+    },
+    {
+      "id": "얼음 방패",
+      "rarity": 0,
+      "idx": 60,
+      "setID": 10,
+      "isOwned": false,
+
+      "hp": 110,
+      "def": 11,
+      "recovery": 11
+    },
+    {
+      "id": "지옥의 방패",
+      "rarity": 0,
+      "idx": 61,
+      "setID": 11,
+      "isOwned": false,
+
+      "hp": 120,
+      "def": 12,
+      "recovery": 12
+    },
+    {
+      "id": "피의 방패",
+      "rarity": 0,
+      "idx": 62,
+      "setID": 12,
+      "isOwned": false,
+
+      "hp": 130,
+      "def": 13,
+      "recovery": 13
+    },
+    {
+      "id": "서늘한 방패",
+      "rarity": 0,
+      "idx": 63,
+      "setID": 13,
+      "isOwned": false,
+
+      "hp": 140,
+      "def": 14,
+      "recovery": 14
+    },
+    {
+      "id": "옭아매는 방패",
+      "rarity": 0,
+      "idx": 64,
+      "setID": 14,
+      "isOwned": false,
+
+      "hp": 150,
+      "def": 15,
+      "recovery": 15
+    },
+    {
+      "id": "저주받은 방패",
+      "rarity": 0,
+      "idx": 65,
+      "setID": 15,
+      "isOwned": false,
+
+      "hp": 160,
+      "def": 16,
+      "recovery": 16
+    },
+    {
+      "id": "부조화의 방패",
+      "rarity": 0,
+      "idx": 66,
+      "setID": 16,
+      "isOwned": false,
+
+      "hp": 170,
+      "def": 17,
+      "recovery": 17
+    },
+    {
+      "id": "신비한 방패",
+      "rarity": 0,
+      "idx": 67,
+      "setID": 17,
+      "isOwned": false,
+
+      "hp": 180,
+      "def": 18,
+      "recovery": 18
+    },
+    {
+      "id": "신념의 방패",
+      "rarity": 0,
+      "idx": 68,
+      "setID": 18,
+      "isOwned": false,
+
+      "hp": 190,
+      "def": 19,
+      "recovery": 19
+    },
+    {
+      "id": "흉측한 방패",
+      "rarity": 0,
+      "idx": 69,
+      "setID": 19,
+      "isOwned": false,
+
+      "hp": 200,
+      "def": 20,
+      "recovery": 20
+    },
+    {
+      "id": "마법공학 방패",
+      "rarity": 0,
+      "idx": 70,
+      "setID": 20,
+      "isOwned": false,
+
+      "hp": 210,
+      "def": 21,
+      "recovery": 21
+    },
+    {
+      "id": "찬란한 방패",
+      "rarity": 0,
+      "idx": 71,
+      "setID": 21,
+      "isOwned": false,
+
+      "hp": 220,
+      "def": 22,
+      "recovery": 22
+    },
+    {
+      "id": "진실의 방패",
+      "rarity": 0,
+      "idx": 72,
+      "setID": 22,
+      "isOwned": false,
+
+      "hp": 230,
+      "def": 23,
+      "recovery": 23
+    },
+    {
+      "id": "으스스한 방패",
+      "rarity": 0,
+      "idx": 73,
+      "setID": 23,
+      "isOwned": false,
+
+      "hp": 240,
+      "def": 24,
+      "recovery": 24
+    },
+    {
+      "id": "불변의 방패",
+      "rarity": 0,
+      "idx": 74,
+      "setID": 24,
+      "isOwned": false,
+
+      "hp": 250,
+      "def": 25,
+      "recovery": 25
+    }
+  ]
+}

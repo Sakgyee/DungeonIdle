@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Noto_Sans_KR">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TextMesh Pro/Fonts/Noto_Sans_KR.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
